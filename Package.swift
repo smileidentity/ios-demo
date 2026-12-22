@@ -13,7 +13,7 @@ let package = Package(
         ),
         .library(
             name: "UseSmileIDBridge",
-            targets: ["UseSmileIDBridge", "UseSmileIDSentrySupport", "UseSmileIDKameraSupport"]
+            targets: ["UseSmileIDBridge", "UseSmileIDSentrySupport", "UseSmileIDKameraSupport", "UseSmileIDNjiaSupport"]
         ),
         .library(
             name: "UseSmileIDVisionFace",
